@@ -200,7 +200,3 @@ kubectl exec -it $(kubectl get pod -l app=database -o name) -- \
 
 ---
 
-## Author
-
-Abdulrahman Yasser
-https://github.com/AbdulrahmanYasser27
